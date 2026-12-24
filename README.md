@@ -6,7 +6,7 @@
 
 EdgeChain is an open-source **research-to-practice initiative** at the intersection of privacy-preserving Edge AI, decentralized IoT, and farmer-controlled collective intelligence. Agriculture is its initial application and validation domain.
 
-Rooted in the practical challenges of smallholder agriculture in Manicaland, Zimbabwe, EdgeChain is progressing toward its next major research and field-validation initiative in the **United States, beginning with Maryland**. The Zimbabwe work remains a continuing source of field insight and a complementary development track.
+EdgeChain has two parallel agricultural pilot tracks: **Maryland, United States**, and **Odzi, Manicaland, Zimbabwe**. Both inform the development and validation of privacy-preserving agricultural intelligence in their respective farming environments.
 
 EdgeChain is built on the Midnight Network.
 
@@ -18,44 +18,46 @@ EdgeChain is built on the Midnight Network.
 **Project platform:** [DisruptiveIoT.org](https://disruptiveiot.org)  
 **Contact:** [Solomon Kembo](https://linkedin.com/in/solomonkembo)
 
-**Explore:** [Pilot progression](#strategic-direction-from-zimbabwe-to-the-united-states) · [Strategic research program](#strategic-research-program) · [Publication agenda](#research-publication-agenda) · [Current MVP](#current-mvp-and-research-platform) · [Architecture](#architecture) · [Team](#team-and-contributors) · [Local development](#local-development)
+**Explore:** [Agricultural pilots](#agricultural-pilots) · [Strategic research program](#strategic-research-program) · [Publication agenda](#research-publication-agenda) · [Current MVP](#current-mvp-and-research-platform) · [Architecture](#architecture) · [Team](#team-and-contributors) · [Local development](#local-development)
 
 ---
 
-## Strategic Direction: From Zimbabwe to the United States
+## Agricultural Pilots
 
-**United States — primary expansion and field-validation priority (2027 onward)**
+EdgeChain has two complementary pilot tracks, each designed around local farming needs and a common research architecture.
 
-EdgeChain's next planned deployment environment is Maryland, where the project will seek collaboration with independent farms, agricultural researchers, Extension professionals, and other relevant institutions. The objective is to validate a reusable framework for farmer-controlled agricultural intelligence, not simply to introduce another weather or farm-management application.
+### Maryland, United States
 
-Initial work will focus on:
+The Maryland pilot focuses on practical microclimate intelligence and irrigation decision support for independent farms, with opportunities for collaboration with agricultural researchers and Extension professionals.
 
-- farmer interviews and participatory identification of practical microclimate and irrigation decisions;
-- low-friction access to the AI Farm Manager and Virtual Ndani Kit, followed by calibrated physical sensing where justified;
-- an initial target of 3–5 independent farms, subject to recruitment, partner agreement, funding, and an appropriate research design;
-- comparison of locally trained, consented centralized benchmark, and federated models where the available data supports a meaningful comparison;
-- evaluation of prediction accuracy, resource use, reliability, cost, usability, and privacy risks;
-- partnerships for scientific evaluation, competitive research funding, and subsequent replication across U.S. agricultural communities.
+- Farmer engagement and identification of practical agricultural decision-making needs.
+- Evaluation of the AI Farm Manager, Virtual Ndani Kit and physical sensing as appropriate.
+- Comparison of local, centralized benchmark and federated models where data and consent permit.
+- Evaluation of agricultural usefulness, reliability, cost, privacy and reproducibility.
 
-**Status:** prospective pilot development. Recruitment, institutional participation, grants, field deployment, and measured impact are not claimed as secured or completed.
+**Status:** pilot planning and partner discovery; recruitment, institutional participation, funding and field deployment are not yet confirmed.
 
-### Zimbabwe — foundation and continuing pilot track
+### Odzi, Zimbabwe
 
-The original agricultural application was shaped by the needs of smallholder farmers in Manicaland, including Odzi and the wider Mutare area. Farmers' ability to retain control of sensitive farm information, participate in shared intelligence, and benefit from their contributions remains foundational to EdgeChain.
+The Odzi pilot in Manicaland focuses on accessible, context-aware farmer assistance and farmer-controlled agricultural intelligence, particularly under resource and connectivity constraints.
 
-The historical pilot designs progressed from a seven-farmer hardware-first concept to a 30-farmer receipt/anchoring concept and then a 20-farmer Virtual Ndani Kit and AI Farm Manager concept. These were successive planning targets, not verified enrollment or completed deployments. The continuing Zimbabwe track focuses on accessible, context-aware farmer assistance, human-assisted observations, affordability, cooperative participation, and eventual hardware and protocol validation.
+- Localized weather and AI-assisted farm guidance.
+- Human-assisted observations through the Virtual Ndani Kit.
+- Farmer and coordinator workflows.
+- Continued development and validation of physical sensing, collaborative intelligence and privacy-preserving contribution mechanisms.
+
+**Status:** existing farmer-facing pilot development and engagement; broader hardware deployment and field outcomes remain subject to validation.
 
 - [Odzi field pilot repository](https://github.com/solkem/edgechain-pilot)
-- [July 2026 pilot evolution and Virtual Ndani context](docs/VIRTUAL_NDANI_AI_FARM_MANAGER_PILOT_PIVOT_CONTEXT.md)
-- [EdgeChain Insights #8: the original Manicaland, Odzi and Mutare vision](https://disruptiveiot.org/writing/edgechain-insights-8-the-data-exists-the-trust-does-not/)
+- [Virtual Ndani Kit and pilot design context](docs/VIRTUAL_NDANI_AI_FARM_MANAGER_PILOT_PIVOT_CONTEXT.md)
 
-The two tracks form a progression in the same research program: community-informed design in Zimbabwe, expanded field validation and institutional collaboration in the United States, and learning that can inform future deployments in both settings. Cross-border pooling of farmer data is not assumed; each deployment requires an appropriate consent, governance, and privacy model.
+Both pilots contribute to the same research questions. Their field activities are designed independently to suit local conditions, with shared technical methods and permitted, privacy-preserving research findings. Cross-border pooling of raw farmer data is not assumed.
 
 ---
 
 ## Strategic Research Program
 
-EdgeChain's working public strategy connects the established research lineage to applied experiments, field validation, and dissemination. The U.S. pilot is an initial agricultural validation environment for broader questions in privacy-preserving Edge AI and decentralized IoT.
+EdgeChain's working public strategy connects the established research lineage to applied experiments, field validation, and dissemination. The Maryland and Odzi pilots provide complementary agricultural validation environments for broader questions in privacy-preserving Edge AI and decentralized IoT.
 
 | Research objective | Principal workstreams | Intended outputs |
 |---|---|---|
@@ -70,8 +72,8 @@ The fourth objective is a cross-cutting commitment: research results should be s
 
 | Planning horizon | Focus | Evidence of progress |
 |---|---|---|
-| Early 2027 | U.S. partner discovery, research questions, protocol inventory, related-work review | Interview summaries, approved pilot scope, research questions, literature map |
-| 2027 field season (subject to readiness) | Initial Maryland feasibility pilot; continued Zimbabwe learning; protocol and model evaluation | Documented consent and recruitment, calibrated measurements where available, benchmark results, limitations |
+| Early 2027 | Pilot partner engagement, research questions, protocol inventory, related-work review | Interview summaries, approved pilot scope, research questions, literature map |
+| 2027 field season (subject to readiness) | Maryland and Odzi pilot activities; protocol and model evaluation | Documented consent and recruitment, calibrated measurements where available, benchmark results, limitations |
 | 2027–2028 | Reproducible research artifacts and initial manuscript preparation | Versioned experimental code, protocols, technical reports, preprint or manuscript submissions where scientifically justified |
 | 2028 onward | Independent replication, additional field sites and publication cycles, transferability and sustainable deployment | External evaluation, documented replication, publications if accepted, evidence-based expansion |
 
@@ -535,7 +537,7 @@ The repository will serve as a living, evidence-based record of the research pro
 
 Planned documentation improvements (not all files exist today):
 
-- [x] `README.md` — strategic research and pilot progression, publication agenda, contributor history, and technical maturity.
+- [x] `README.md` — strategic research and parallel pilot tracks, publication agenda, contributor history, and technical maturity.
 - [ ] `STRATEGIC_PLAN.md` — public research strategy, pilot milestones, resources, risks, evaluation, and scientific publication objectives.
 - [ ] `ROADMAP.md` — measurable milestones with GitHub issues and acceptance criteria.
 - [ ] `CHANGELOG.md` — dated, substantive changes and research milestones.
