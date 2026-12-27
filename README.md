@@ -15,7 +15,7 @@ EdgeChain is built on the Midnight Network.
 [![Python Lab CI](https://github.com/solkem/edgechain/actions/workflows/python-lab-ci.yml/badge.svg)](https://github.com/solkem/edgechain/actions/workflows/python-lab-ci.yml)
 
 **Live app:** [edgechain-midnight.fly.dev](https://edgechain-midnight.fly.dev)  
-**Project platform:** [DisruptiveIoT.org](https://disruptiveiot.org)  
+**Blog:** [DisruptiveIoT.org](https://disruptiveiot.org)  
 **Contact:** [Solomon Kembo](https://linkedin.com/in/solomonkembo)
 
 **Explore:** [Agricultural pilots](#agricultural-pilots) · [Strategic research program](#strategic-research-program) · [Publication agenda](#research-publication-agenda) · [Current MVP](#current-mvp-and-research-platform) · [Architecture](#architecture) · [Team](#team-and-contributors) · [Local development](#local-development)
@@ -35,7 +35,7 @@ The Maryland pilot focuses on practical microclimate intelligence and irrigation
 - Comparison of local, centralized benchmark and federated models where data and consent permit.
 - Evaluation of agricultural usefulness, reliability, cost, privacy and reproducibility.
 
-**Status:** pilot planning and partner discovery; recruitment, institutional participation, funding and field deployment are not yet confirmed.
+**Status:** pilot planning and partner discovery; recruitment, and sourcing institutional participation, funding and field deployment.
 
 ### Odzi, Zimbabwe
 
