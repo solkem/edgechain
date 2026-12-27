@@ -18,7 +18,7 @@ EdgeChain is built on the Midnight Network.
 **Blog:** [DisruptiveIoT.org](https://disruptiveiot.org)  
 **Contact:** [Solomon Kembo](https://linkedin.com/in/solomonkembo)
 
-**Explore:** [Agricultural pilots](#agricultural-pilots) · [Strategic research program](#strategic-research-program) · [Publication agenda](#research-publication-agenda) · [Current MVP](#current-mvp-and-research-platform) · [Architecture](#architecture) · [Team](#team-and-contributors) · [Local development](#local-development)
+**Explore:** [Agricultural pilots](#agricultural-pilots) · [PASS Research Strategy](#pass-research-strategy) · [Publication agenda](#research-publication-agenda) · [Current MVP](#current-mvp-and-research-platform) · [Architecture](#architecture) · [Team](#team-and-contributors) · [Local development](#local-development)
 
 ---
 
@@ -55,16 +55,18 @@ Both pilots contribute to the same research questions. Their field activities ar
 
 ---
 
-## Strategic Research Program
+## PASS Research Strategy
+
+**PASS** is EdgeChain's four-pronged research strategy:
 
 EdgeChain's working public strategy connects the established research lineage to applied experiments, field validation, and dissemination. The Maryland and Odzi pilots provide complementary agricultural validation environments for broader questions in privacy-preserving Edge AI and decentralized IoT.
 
 | Research objective | Principal workstreams | Intended outputs |
 |---|---|---|
-| **1. Privacy-preserving Edge AI** | Local/edge inference, Ndani Kit, federated learning, farmer-controlled data and portability | Reference implementations, comparative model evaluation, deployment guidance |
-| **2. AI oversight and contribution integrity** | MARS, adversarial FL evaluation, governance of AI-assisted oversight, human review | Reproducible experiments, baseline comparisons, audit methods, research manuscripts |
-| **3. Selective disclosure and privacy-preserving edge coordination** | BRACE, ACR, hardware-backed credentials, nullifiers, Midnight, Freedom Nodes | Protocol specifications, threat models, security analyses, performance benchmarks |
-| **4. Scientific publication and open dissemination** | Literature review, rigorous experimental design, independent collaboration, reproducible research and publication | Technical reports, preprints where appropriate, peer-reviewed conference and journal submissions, open code and replication artifacts |
+| **P — Privacy-Preserving Edge AI** | Local/edge inference, Ndani Kit, federated learning, farmer-controlled data and portability | Reference implementations, comparative model evaluation, deployment guidance |
+| **A — AI Oversight and Contribution Integrity** | MARS, adversarial FL evaluation, governance of AI-assisted oversight, human review | Reproducible experiments, baseline comparisons, audit methods, research manuscripts |
+| **S — Selective Disclosure and Privacy-Preserving Coordination** | BRACE, ACR, hardware-backed credentials, nullifiers, Midnight, Freedom Nodes | Protocol specifications, threat models, security analyses, performance benchmarks |
+| **S — Scientific Publication and Open Dissemination** | Literature review, rigorous experimental design, independent collaboration, reproducible research and publication | Technical reports, preprints where appropriate, peer-reviewed conference and journal submissions, open code and replication artifacts |
 
 The fourth objective is a cross-cutting commitment: research results should be shared, critically evaluated, and made reproducible, including negative or inconclusive findings. Publication is an intended outcome, not a claim of acceptance or peer review.
 
