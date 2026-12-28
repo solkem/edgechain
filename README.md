@@ -39,12 +39,23 @@ This question guides the research beyond any particular model, device, blockchai
 
 Emerging AI, data and automation technologies may improve productivity, but the ability to adopt and benefit from them is uneven. For independent producers, access to intelligence is not the same as access to intelligence that reflects their actual circumstances. Nor does access necessarily imply control over the resulting data, models, decisions or infrastructure.
 
-EdgeChain draws on several complementary lines of research:
+### Methodological foundation: diagnostics before prescription
+
+EdgeChain draws particularly on Dani Rodrik's [Diagnostics Before Prescription (2010)](https://doi.org/10.1257/jep.24.3.33) and the Growth Diagnostics framework developed with Ricardo Hausmann and Andrés Velasco. The central insight is that development constraints differ across economies and that interventions should be selected in response to the constraints that actually bind in a particular context, rather than prescribed from a universal sectoral or technological model.
+
+EdgeChain applies this reasoning by analogy at the level of independent producers and pilot communities: identify the constraints to productive activity, investigate their local causes, and evaluate whether emerging intelligence technologies can address them. The research does not assume that every producer needs the same technology, or that edge processing, cooperative learning, or agricultural automation is always beneficial.
+
+**Universal questions. Context-specific answers.** Generalize the research framework and evaluation methods, not the circumstances of its participants.
+
+Rodrik's later work on technological change and global value chains extends this rationale: changing technologies can reshape the productive opportunities available to different economies. Ndii's agriculture-led development thesis provides a complementary, sector-specific hypothesis for investigation, not a universal prescription for African economies. The relevance of agricultural productivity and other potential constraints must be examined in their own economic and institutional contexts.
+
+### Selected research foundations
 
 | Reference | Relevance to EdgeChain |
 |---|---|
-| David Ndii (2022), [Africa's Infrastructure-Led Growth Experiment Is Faltering. It Is Time to Focus on Agriculture](https://carnegieendowment.org/research/2022/12/africas-infrastructure-led-growth-experiment-is-faltering-it-is-time-to-focus-on-agriculture?center=global) | Motivates investigation of smallholder agricultural productivity as one pathway to economic development in African contexts. |
-| Dani Rodrik (2018), [New Technologies, Global Value Chains, and Developing Economies](https://www.nber.org/papers/w25164) | Examines how technology and global value chains alter traditional labor-intensive development opportunities. |
+| **Dani Rodrik (2010), [Diagnostics Before Prescription](https://doi.org/10.1257/jep.24.3.33)** | Primary methodological reference: identify context-specific binding constraints before choosing remedies; informs pilot discovery and evidence-led selection of interventions. |
+| Dani Rodrik (2018), [New Technologies, Global Value Chains, and Developing Economies](https://www.nber.org/papers/w25164) | Examines how technology and global value chains alter traditional labor-intensive development opportunities, informing assessment of evolving productive capabilities. |
+| David Ndii (2022), [Africa's Infrastructure-Led Growth Experiment Is Faltering. It Is Time to Focus on Agriculture](https://carnegieendowment.org/research/2022/12/africas-infrastructure-led-growth-experiment-is-faltering-it-is-time-to-focus-on-agriculture?center=global) | Motivates investigation of smallholder agricultural productivity as one possible development pathway in sub-Saharan Africa; its applicability and relative priority depend on local conditions. |
 | Raissa Fabregas, Michael Kremer and Frank Schilbach (2019), [Realizing the Potential of Digital Development: The Case of Agricultural Advice](https://doi.org/10.1126/science.aay3038) | Reviews empirical evidence and limitations of digital agricultural advice, motivating evaluation of useful, accessible information. |
 | FAO (2022), [The State of Food and Agriculture: Leveraging Automation in Agriculture for Transforming Agrifood Systems](https://www.fao.org/3/cb9479en/cb9479en.pdf) | Examines opportunities and barriers to inclusive agricultural automation. |
 | World Bank, [Digital Progress and Trends Report 2025: Strengthening AI Foundations](https://www.worldbank.org/en/publication/dptr2025-ai-foundations/report) | Emphasizes connectivity, compute, context (including locally relevant data) and competency as foundations for AI adoption. |
@@ -118,7 +129,7 @@ These are research hypotheses, not established EdgeChain results. Specific endpo
 
 ### Execution and evidence
 
-1. **Discover and scope:** interview growers and advisers; document existing workflows, unmet needs, available alternatives, cost constraints and consent. Scope out problems already adequately solved.
+1. **Diagnose before prescribing:** interview growers and advisers; document existing workflows, unmet needs, available alternatives, cost constraints and consent. Identify and test which constraints matter most in each pilot before selecting an intervention. Scope out problems already adequately solved.
 2. **Review and design:** map relevant literature and prior art, specify experiments and threat models, choose appropriate benchmarks, define measures and seek agricultural and technical review.
 3. **Prototype and evaluate:** use synthetic lab experiments for controlled technical questions; field evaluation only when suitable participants, permissions, equipment and safeguards are in place.
 4. **Analyze and disseminate:** document uncertainty, negative results, costs and limitations; publish permitted reproducibility artifacts and seek independent review and publication.
