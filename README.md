@@ -2,13 +2,15 @@
 
 > **Prove quality. Keep privacy. Own rewards.**
 >
-> AI-powered, privacy-preserving microclimate intelligence for smallholder agriculture, built on Midnight's zero-knowledge infrastructure.
+> AI-powered, privacy-preserving microclimate intelligence for smallholder and independent agriculture, built on Midnight's zero-knowledge infrastructure.
 
-EdgeChain is an open-source **research-to-practice initiative** at the intersection of privacy-preserving Edge AI, decentralized IoT, and farmer-controlled collective intelligence. Agriculture is its initial application and validation domain.
+EdgeChain is an open-source **research-to-practice initiative** at the intersection of privacy-preserving Edge AI, decentralized IoT, and participant-controlled intelligence. Agriculture is its initial application and validation domain.
 
-EdgeChain has two parallel agricultural pilot tracks: **Maryland, United States**, and **Odzi, Manicaland, Zimbabwe**. Both inform the development and validation of privacy-preserving agricultural intelligence in their respective farming environments.
+### Our North Star
 
-EdgeChain is built on the Midnight Network.
+> **How can emerging intelligence technologies enhance the productive capabilities of independent economic actors while preserving their autonomy, privacy and ability to participate in collective learning?**
+
+This question guides the research beyond any particular model, device, blockchain or application. EdgeChain investigates how smaller, independent producers can benefit from intelligence technologies in their own operating environments, without making centralized data custody or collective participation a condition of access.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Midnight Testnet](https://img.shields.io/badge/Midnight-Network-8B5CF6)](https://midnight.network)
@@ -18,48 +20,75 @@ EdgeChain is built on the Midnight Network.
 **Blog:** [DisruptiveIoT.org](https://disruptiveiot.org)  
 **Contact:** [Solomon Kembo](https://linkedin.com/in/solomonkembo)
 
-**Explore:** [Agricultural pilots](#agricultural-pilots) · [PASS Research Strategy](#pass-research-strategy) · [Publication agenda](#research-publication-agenda) · [Current MVP](#current-mvp-and-research-platform) · [Architecture](#architecture) · [Team](#team-and-contributors) · [Local development](#local-development)
+**Explore:** [Research motivation](#research-motivation-and-intellectual-foundations) · [Three dimensions of intelligence](#three-dimensions-of-intelligence) · [PASS framework](#pass-research-framework) · [Research strategy](#research-strategy) · [Agricultural pilots](#agricultural-pilots) · [Current MVP](#current-mvp-and-research-platform) · [Publication agenda](#research-publication-agenda) · [Technology horizon](#evolving-technological-landscape) · [Architecture](#architecture) · [Collaboration](#collaboration-and-resourcing) · [Local development](#local-development)
+
+**At a glance (December 2026):**
+
+| Area | Status and evidence |
+|---|---|
+| Research foundations | Published research from 2020 and 2023; see [Research Lineage](#research-lineage). |
+| Applied platform | Farmer-facing MVP and coordinator workflow; observations currently include manual inputs. |
+| Experimental platform | Synthetic federated-learning and oversight experiments; prototype/testnet privacy infrastructure. See [codebase status](CODEBASE_STATUS.md). |
+| Odzi, Zimbabwe | Existing farmer-facing development and engagement; field validation and hardware expansion remain in progress or planned. |
+| Maryland, United States | Proposed independent agricultural pilot; stakeholder discovery and recruitment, not an established field deployment. |
+| Outcomes | Agricultural impact, economic viability, production privacy guarantees and broader replication remain to be evaluated. |
 
 ---
 
-## Agricultural Pilots
+## Research Motivation and Intellectual Foundations
 
-EdgeChain has two complementary pilot tracks, each designed around local farming needs and a common research architecture.
+Emerging AI, data and automation technologies may improve productivity, but the ability to adopt and benefit from them is uneven. For independent producers, access to intelligence is not the same as access to intelligence that reflects their actual circumstances. Nor does access necessarily imply control over the resulting data, models, decisions or infrastructure.
 
-### Maryland, United States
+EdgeChain draws on several complementary lines of research:
 
-The Maryland pilot focuses on practical microclimate intelligence and irrigation decision support for independent farms, with opportunities for collaboration with agricultural researchers and Extension professionals.
+| Reference | Relevance to EdgeChain |
+|---|---|
+| David Ndii (2022), [Africa's Infrastructure-Led Growth Experiment Is Faltering. It Is Time to Focus on Agriculture](https://carnegieendowment.org/research/2022/12/africas-infrastructure-led-growth-experiment-is-faltering-it-is-time-to-focus-on-agriculture?center=global) | Motivates investigation of smallholder agricultural productivity as one pathway to economic development in African contexts. |
+| Dani Rodrik (2018), [New Technologies, Global Value Chains, and Developing Economies](https://www.nber.org/papers/w25164) | Examines how technology and global value chains alter traditional labor-intensive development opportunities. |
+| Raissa Fabregas, Michael Kremer and Frank Schilbach (2019), [Realizing the Potential of Digital Development: The Case of Agricultural Advice](https://doi.org/10.1126/science.aay3038) | Reviews empirical evidence and limitations of digital agricultural advice, motivating evaluation of useful, accessible information. |
+| FAO (2022), [The State of Food and Agriculture: Leveraging Automation in Agriculture for Transforming Agrifood Systems](https://www.fao.org/3/cb9479en/cb9479en.pdf) | Examines opportunities and barriers to inclusive agricultural automation. |
+| World Bank, [Digital Progress and Trends Report 2025: Strengthening AI Foundations](https://www.worldbank.org/en/publication/dptr2025-ai-foundations/report) | Emphasizes connectivity, compute, context (including locally relevant data) and competency as foundations for AI adoption. |
+| University of Maryland (2026), [Facing Water Shortages, Local Farmers Tap Into Tech to Save Money, Boost Yield](https://www.agnr.umd.edu/news/facing-water-shortages-local-farmers-tap-tech-save-money-boost-yield) | Documents field-specific irrigation sensing and the limitations of advice drawn from different soil and climate conditions, illustrating a practical Maryland research context. |
 
-- Farmer engagement and identification of practical agricultural decision-making needs.
-- Evaluation of the AI Farm Manager, Virtual Ndani Kit and physical sensing as appropriate.
-- Comparison of local, centralized benchmark and federated models where data and consent permit.
-- Evaluation of agricultural usefulness, reliability, cost, privacy and reproducibility.
-
-**Status:** pilot planning and partner discovery; recruitment, and sourcing institutional participation, funding and field deployment.
-
-### Odzi, Zimbabwe
-
-The Odzi pilot in Manicaland focuses on accessible, context-aware farmer assistance and farmer-controlled agricultural intelligence, particularly under resource and connectivity constraints.
-
-- Localized weather and AI-assisted farm guidance.
-- Human-assisted observations through the Virtual Ndani Kit.
-- Farmer and coordinator workflows.
-- Continued development and validation of physical sensing, collaborative intelligence and privacy-preserving contribution mechanisms.
-
-**Status:** existing farmer-facing pilot development and engagement; broader hardware deployment and field outcomes remain subject to validation.
-
-- [Odzi field pilot repository](https://github.com/solkem/edgechain-pilot)
-- [Virtual Ndani Kit and pilot design context](docs/VIRTUAL_NDANI_AI_FARM_MANAGER_PILOT_PIVOT_CONTEXT.md)
-
-Both pilots contribute to the same research questions. Their field activities are designed independently to suit local conditions, with shared technical methods and permitted, privacy-preserving research findings. Cross-border pooling of raw farmer data is not assumed.
+These are external intellectual foundations, not endorsements, partnerships or evidence of EdgeChain's effectiveness. They motivate different aspects of the research; they do not settle debates about industrial policy, agriculture-led development, automation or the choice of technical architecture. The literature review will include competing explanations, limitations and domain-specific evidence. EdgeChain's own earlier publications are listed separately under [Research Lineage](#research-lineage).
 
 ---
 
-## PASS Research Strategy
+## The Problem
 
-**PASS** is EdgeChain's four-pronged research strategy:
+Independent producers need timely, affordable and contextually relevant information to make productive decisions. In agriculture, regional weather, generic recommendations and existing advisory tools are useful starting points, but may not capture differences in soil, rainfall, crops, water availability, management practices or a farmer's accumulated experience.
 
-EdgeChain's working public strategy connects the established research lineage to applied experiments, field validation, and dissemination. The Maryland and Odzi pilots provide complementary agricultural validation environments for broader questions in privacy-preserving Edge AI and decentralized IoT.
+Farm-level observations, such as soil moisture, rainfall, temperature and humidity, may improve decisions about irrigation and other farm activities. Whether the improvement justifies the cost and complexity of additional data collection is an empirical question.
+
+Useful information can also be sensitive: location, production conditions, business practices and economic vulnerability may be inferred from agricultural data. Centralized collection and opaque model decisions can create concerns about privacy, data control, dependence and trust. Participants may have little reason to share data if the benefit to them is uncertain.
+
+EdgeChain therefore investigates three related problems: contextual usefulness, appropriate control over intelligence infrastructure, and trustworthy voluntary knowledge exchange. Its research begins with a producer's real decision-making needs, rather than assuming that federated learning, blockchain, physical hardware or cooperative membership is necessary.
+
+---
+
+## Three Dimensions of Intelligence
+
+| Dimension | Definition | Agricultural example |
+|---|---|---|
+| **Local intelligence — relevance** | Intelligence grounded in a participant's circumstances, environment, observations and accumulated knowledge. | An AI Farm Manager adapts guidance to a farmer's crop, field conditions and prior observations. This may use cloud or edge computing. |
+| **Edge intelligence — proximity and control** | Intelligence processed near the source of data, potentially improving privacy, resilience, latency and control. | A farm-controlled device processes sensor observations locally, where the workload and resources permit. |
+| **Cooperative intelligence — collective learning** | Intelligence enhanced through voluntary, appropriately governed learning or knowledge exchange among participants with relevant and complementary experiences. | Comparable farms opt in to benchmark or collaboratively improve a model, with suitable privacy safeguards. |
+
+The dimensions are complementary but independent. A cloud-hosted assistant can be locally relevant; an edge device can run a generic model without local adaptation; and a cooperative model can use different computing architectures. Incorporating all three is not a prerequisite for usefulness.
+
+**Cooperative intelligence is not cooperative farming.** Participants need not pool land, management, finances or raw farm data, join a formal agricultural cooperative or learn across dissimilar environments. A farmer can use the individual intelligence workflow without contributing to shared learning.
+
+The research evaluates the individual and combined benefits and costs of these dimensions. If cooperative learning or edge processing does not improve a given use case, that result should inform the design rather than be treated as a failure to adopt the technology.
+
+---
+
+---
+
+## PASS Research Framework
+
+**PASS** is EdgeChain's research framework: four complementary pillars that define what the initiative investigates and how research outputs are made available for scrutiny. It is distinct from the overall research strategy, which determines how research is planned, resourced, executed, evaluated and communicated.
+
+The framework connects the established research lineage to applied experiments, field validation and dissemination. The fourth pillar is cross-cutting.
 
 | Research objective | Principal workstreams | Intended outputs |
 |---|---|---|
@@ -69,6 +98,33 @@ EdgeChain's working public strategy connects the established research lineage to
 | **S — Scientific Publication and Open Dissemination** | Literature review, rigorous experimental design, independent collaboration, reproducible research and publication | Technical reports, preprints where appropriate, peer-reviewed conference and journal submissions, open code and replication artifacts |
 
 The fourth objective is a cross-cutting commitment: research results should be shared, critically evaluated, and made reproducible, including negative or inconclusive findings. Publication is an intended outcome, not a claim of acceptance or peer review.
+
+---
+
+## Research Strategy
+
+The North Star defines the enduring question; PASS defines the research framework; the research strategy sets out how the questions will be investigated; the pilots supply contrasting real-world environments. The following is the current public strategic outline. A fuller, versioned research strategic plan and operational roadmap are planned, not represented as already published.
+
+### Research questions and comparative evaluation
+
+| Question | Proposed comparisons | Candidate evaluation measures |
+|---|---|---|
+| Does local intelligence improve individual decisions? | Existing farm practice, public weather and advisory tools, versus context-aware assistance using farm observations and history. | Recommendation relevance and accuracy against expert or observed evidence; usability, adoption, timeliness, irrigation decisions and resource use where measurable. |
+| When does edge intelligence improve delivery or control? | Comparable workloads on centralized and local/edge infrastructure, where technically feasible. | Cost, latency, uptime, offline resilience, energy use, data exposure and portability. |
+| Does cooperative intelligence add value beyond individual intelligence? | Local-only versus suitable centralized and collaborative/federated baselines; compare participants with relevant profiles and evaluate heterogeneous data. | Incremental predictive or decision performance, fairness, robustness, participation burden and privacy trade-offs. |
+| Can contributions be verified without unnecessary disclosure? | Alternative credential, aggregation, oversight and proof approaches under explicit threat models. | Threat resistance, leakage, false acceptance/rejection, proof cost, auditability and human oversight. |
+
+These are research hypotheses, not established EdgeChain results. Specific endpoints, sample sizes, agronomic measures, data policies and acceptance criteria will be agreed before substantive field studies with appropriate collaborators. Comparisons will account for crop, season, site, baseline tools and other confounding factors. Small feasibility pilots cannot by themselves establish causal yield or economic impact.
+
+### Execution and evidence
+
+1. **Discover and scope:** interview growers and advisers; document existing workflows, unmet needs, available alternatives, cost constraints and consent. Scope out problems already adequately solved.
+2. **Review and design:** map relevant literature and prior art, specify experiments and threat models, choose appropriate benchmarks, define measures and seek agricultural and technical review.
+3. **Prototype and evaluate:** use synthetic lab experiments for controlled technical questions; field evaluation only when suitable participants, permissions, equipment and safeguards are in place.
+4. **Analyze and disseminate:** document uncertainty, negative results, costs and limitations; publish permitted reproducibility artifacts and seek independent review and publication.
+5. **Iterate and transfer:** use findings, not the existence of a prototype, to decide whether to refine, discontinue or replicate an approach in other settings.
+
+Field work requires site-specific consent, data governance and any applicable institutional or ethics review. Farmer-facing recommendations require agronomic review and appropriate human oversight; experimental advice is not a substitute for qualified agricultural guidance.
 
 ### Implementation and publication milestones
 
@@ -81,24 +137,54 @@ The fourth objective is a cross-cutting commitment: research results should be s
 
 These are planning horizons, not commitments by any external collaborator or funding body. Milestones may change in response to farmer needs, funding, research results, and deployment readiness.
 
+### Evolving technology as a strategic input
+
+The research strategy will incorporate periodic horizon scanning of AI, data systems, edge computing and robotics, with adoption based on evidence rather than novelty. See [Evolving Technological Landscape](#evolving-technological-landscape).
+
 ---
 
-## The Problem
+## Agricultural Pilots
 
-Smallholder farms generate hyper-local microclimate data that can support better agricultural decisions, climate research, insurance, forecasting, and collaborative AI. Soil moisture, rainfall, humidity, temperature, and related farm-level observations can provide information that regional averages cannot.
+EdgeChain has two complementary, independently designed agricultural research tracks: **Maryland, United States**, and **Odzi, Manicaland, Zimbabwe**. They investigate shared research questions under different conditions; neither is intended to represent an entire country.
 
-But useful agricultural data can also be sensitive. Farm-level observations may reveal identity, location, production conditions, or economic vulnerability. Centralized data collection can therefore create privacy, trust, and control concerns for the people who generate the data.
+### Maryland, United States
 
-The result is a recurring coordination problem:
+**Preferred initial profile:** small commercial specialty-crop growers or market gardens, provided interviews confirm a genuine unmet problem and willingness to participate.
 
-- valuable data may remain unused
-- collaborative AI models may remain weak
-- farmers may lose control over information they generate
-- institutions may struggle to collaborate without creating additional privacy risk
+The potential focus is farm-specific microclimate intelligence and irrigation decision support in a setting with established Extension services, public weather infrastructure and commercial precision-agriculture tools. The research must therefore demonstrate incremental usefulness, affordability or autonomy relative to available alternatives, rather than recreate them.
 
-**The data can be valuable. Participation requires trust.**
+- Engage independent growers, agricultural researchers and Extension professionals to identify decisions where farm-specific information could be useful.
+- Evaluate the AI Farm Manager, Virtual Ndani Kit and physical sensing as appropriate to the selected needs.
+- Compare context-aware assistance against existing practices and public baselines, then investigate edge deployment and optional collaborative learning if justified.
+- Assess agricultural usefulness, reliability, cost, privacy, reproducibility and implications for water/resource management where measurable.
+- Investigate relevant peer benchmarking or learning only if comparable growers express interest and an incremental benefit can be tested.
 
-EdgeChain is designed to explore how privacy-preserving Edge AI and decentralized infrastructure can close that gap.
+**Status:** proposed pilot, partner discovery and planning. Recruitment, institutional participation, funding, study scope and field deployment are not represented as secured. The choice of profile may change after discovery. No requirement exists for growers to join a farming cooperative.
+
+### Odzi, Zimbabwe
+
+The Odzi pilot in Manicaland focuses on accessible, context-aware farmer assistance and farmer-controlled agricultural intelligence, particularly under resource and connectivity constraints.
+
+- Localized weather and AI-assisted farm guidance, including accessible language and workflows.
+- Human-assisted observations through the Virtual Ndani Kit.
+- Farmer and coordinator workflows and follow-up on practical recommendations.
+- Continued development and validation of affordable physical sensing, connectivity resilience and privacy-preserving contribution mechanisms.
+- Investigate voluntary learning among farmers with genuinely comparable conditions and needs where consent and evidence justify it.
+
+**Status:** existing farmer-facing pilot development and engagement; broader hardware deployment, recruitment and field outcomes remain subject to validation.
+
+- [Odzi field pilot repository](https://github.com/solkem/edgechain-pilot)
+- [Virtual Ndani Kit and pilot design context](docs/VIRTUAL_NDANI_AI_FARM_MANAGER_PILOT_PIVOT_CONTEXT.md)
+
+### Why two contrasting environments?
+
+| Maryland | Odzi |
+|---|---|
+| Evaluate usefulness against existing agricultural tools, infrastructure and advisory services. | Evaluate accessible advice and affordable, context-aware workflows under more constrained resources and connectivity. |
+| Investigate edge control and interoperability where they offer measurable advantages. | Investigate whether low-cost edge infrastructure, offline resilience and human-assisted inputs are practical. |
+| Study voluntary peer learning only if relevant growers have a reason to collaborate. | Study voluntary community learning only among participants whose knowledge is relevant and whose permissions allow it. |
+
+The transferable outputs are common research methods, software architecture, privacy protocols, evaluation procedures and permitted research findings. **The two tracks are not a cross-border farming cooperative, and cross-border sharing of farm-specific knowledge, raw data or model updates is not presumed.** Any cross-site learning experiment would require an independently established scientific rationale, comparable data and appropriate permissions.
 
 ---
 
@@ -107,19 +193,20 @@ EdgeChain is designed to explore how privacy-preserving Edge AI and decentralize
 EdgeChain combines farmer-facing AI with privacy-preserving infrastructure designed to let useful facts be verified without routinely exposing the underlying raw agricultural data.
 
 ```text
+Illustrative protocol goal (not a production guarantee):
 Device proves: "My soil moisture reading is above threshold"
 Chain verifies: yes
 Authorized participant receives: proof of the condition
 Proof does not need to reveal: farmer identity, precise location, or raw sensor value
 ```
 
-The architecture combines three core technologies:
+The farmer-facing contextual workflow can operate independently of the deeper research infrastructure. Where justified, the architecture investigates three core technologies:
 
 1. **Federated learning**  
    Models can be trained across distributed endpoints while reducing the need to centralize raw farm data.
 
 2. **Zero-knowledge proofs**  
-   Devices can prove contribution quality, threshold conditions, or eligibility while minimizing disclosure of identity, location, and raw values.
+   Devices can prove specified predicates or eligibility under explicit assumptions while minimizing disclosure of identity, location and raw values. A proof alone does not establish that a sensor is accurate or that its inputs reflect physical reality.
 
 3. **Midnight smart contracts**  
    Private contract state, replay resistance, and privacy-preserving eligibility logic can support coordination without requiring a central operator to custody every participant's underlying data.
@@ -167,7 +254,7 @@ This staged approach allows the farmer-facing AI workflow to be evaluated while 
 
 ## Why Privacy Matters
 
-EdgeChain treats privacy as an architectural requirement rather than an optional feature.
+EdgeChain treats data protection and participant control as architectural requirements. The appropriate safeguards should be proportionate to actual risk and evaluated for usefulness, operational cost and residual leakage. Federated learning alone does not guarantee privacy; zero-knowledge proofs do not eliminate all metadata or input-integrity risks.
 
 For farmers, privacy-preserving infrastructure can support:
 
@@ -206,7 +293,9 @@ EdgeChain is developing candidate research contributions that deserve evaluation
 | **BRACE — Blind Registration via Anonymous Commitment Enrollment** | Can hardware-backed enrollment establish eligible device membership while minimizing identity disclosure and linkability? | Formal protocol and trust assumptions; adversarial model; correctness and privacy analysis; comparison with alternative credential/commitment schemes; hardware and proof performance tests. |
 | **ACR — Anonymous Contribution Rewards** | Can verified eligibility and nullifiers support private, replay-resistant contribution accounting without unnecessarily linking claims to participants? | Explicit eligibility and security properties; duplicate/replay and collusion tests; privacy-leakage analysis; proof cost and scalability evaluation; no assumption of production reward settlement. |
 | **Privacy-preserving AI oversight** | Can a human-supervised AI auditor detect anomalous contributions from minimized audit records without exposing raw participant data? | Compare heuristic and model-assisted oversight; labeled scenarios, calibrated error metrics, privacy analysis, reproducible configurations; do not equate dry-run outputs with live model performance. |
-| **Applied microclimate intelligence** | Under what conditions does farmer-controlled collaborative learning add useful information beyond local and public-weather baselines? | Agricultural research collaboration, consent and appropriate ethics review, calibrated sensors, adequate sample size, meaningful baselines and honest reporting of field limitations. |
+| **Applied local microclimate intelligence** | Does context-aware assistance improve individual decisions beyond existing practice and public-weather or advisory baselines? | Agricultural research collaboration, consent and appropriate ethics review, calibrated observations where applicable, adequate sample size, meaningful baselines and field limitations. |
+| **Edge intelligence deployment** | Where do local processing and farmer-controlled infrastructure provide measurable benefits relative to centralized alternatives? | Comparable workloads; performance, cost, privacy, connectivity and reliability measures; documented resource constraints. |
+| **Cooperative microclimate intelligence** | Under what conditions does voluntary learning among relevant participants add value beyond individual local intelligence? | Site-specific relevance, consent, non-IID analysis, local-only and appropriate aggregation baselines, uncertainty and privacy evaluation. |
 
 Research references and implementation starting points:
 
@@ -228,6 +317,22 @@ Research references and implementation starting points:
 
 Public research artifacts must exclude private farm data, secrets and identifying information unless appropriate consent and protections are in place. Authorship and acknowledgments should reflect actual contributions and be agreed with collaborators. Formal human-participant research and data collection should follow applicable institutional review, consent, and data-governance requirements.
 
+---
+
+## Evolving Technological Landscape
+
+EdgeChain's research strategy treats emerging AI, data and robotics capabilities as an evolving set of tools, not an end in themselves. The North Star and PASS framework guide decisions as technologies change.
+
+| Area | Research relevance | Current boundary |
+|---|---|---|
+| Agentic AI | Contextual reasoning, planning, memory, tool use, feedback and oversight. | AI Farm Manager and structured memory workflows exist; autonomous agent capabilities require explicit evaluation and appropriate human control. |
+| Data systems | Locally relevant data, provenance, calibration, interoperability, portability and privacy. | Manual observations and synthetic data are distinguishable from future validated physical sensor data. |
+| Edge AI and IoT | Efficient distributed inference, reliable sensing, local control, connectivity resilience. | Firmware, edge infrastructure and proof paths are at varying stages of prototyping; local deployment is to be compared with alternatives. |
+| Robotics and automation | Potential progression from sensing and planning to authorized physical intervention. | Forward-looking research consideration, not an implemented agricultural robotics capability. |
+
+The planned technology horizon review will record dated developments, sources, relevant research questions, feasibility, safety and privacy risks, and evidence required for adoption. It should be reviewed periodically and whenever material changes occur. Candidate technologies are adopted only when evaluation indicates value in usefulness, affordability, reliability, autonomy or trustworthy participation.
+
+A possible long-term progression is observation → interpretation → prediction → planning → authorized intervention → outcome feedback. Physical automation is optional and remains subject to field needs, safety constraints and human oversight.
 
 ---
 
@@ -450,6 +555,84 @@ Current development has used general-purpose edge compute with Ubuntu Server, Do
 
 ---
 
+## Team and Contributors
+
+EdgeChain is a collaborative initiative led by **Solomon Hopewell Kembo**, originating researcher and technical architect, based in Maryland, United States.
+
+The following contributors and coordination roles were documented in the project's pre-September 2026 history:
+
+| Contributor | Documented contribution / role | Location |
+|---|---|---|
+| **Solomon Hopewell Kembo** | Originating research, architecture, strategy and integration; hackathon project lead | Maryland, United States |
+| **Shankar Rao Mata** | Blockchain development and Compact contracts | India |
+| **Lokesh Yadav** | Frontend development / React UI | India |
+| **Charity Chirowamhangu** | AI governance and security | Maryland, United States |
+| **Odzi field coordination** | Farmer relationships, pilot onboarding, check-ins and review | Manicaland, Zimbabwe |
+
+Historical attribution is preserved without implying that every listed collaborator is currently committed to the U.S. pilot. Current and future deployment roles, research participation and authorship will be confirmed separately. The project welcomes agricultural researchers, privacy engineers, federated-learning researchers, and field partners.
+
+See [EdgeChain Insights #7](https://www.linkedin.com/pulse/edgechain-insights-7-when-fields-speak-proof-fear-fight-kembo-9zjoe) for the original hackathon team account and [the historical README](https://github.com/solkem/edgechain/blob/f9e047c9acdb184f86c1936796b4105aaf26d332/README.md) for the previously documented team and field roles.
+
+---
+
+## Research and Impact Direction
+
+EdgeChain's objective is not limited to a single deployment location. Smallholder and independent agriculture provide contrasting application environments for investigating broader questions in privacy-preserving Edge AI and decentralized IoT, including:
+
+- how distributed participants can contribute to collaborative AI without routinely centralizing raw data
+- how contribution quality can be evaluated under privacy constraints
+- how edge devices can establish trustworthy identity without exposing unnecessary participant information
+- how local or farmer-controlled infrastructure can reduce centralized data dependency
+- how AI systems can remain useful under intermittent connectivity and resource constraints
+- how participants can retain meaningful data ownership and exit rights
+
+Field expansion, adoption, and economic-impact claims will be based on documented results rather than assumed deployment numbers.
+
+### Public progress and repository evolution
+
+The repository will serve as a living, evidence-based record of the research program. Substantial milestones should be linked to dated commits, releases, experiment artifacts, field reports, or independently verifiable partner documentation. Planned milestones, active experiments, validated results, and accepted publications should be distinguished explicitly.
+
+Planned documentation improvements (not all files exist today):
+
+- [x] `README.md` — North Star, external research foundations, intelligence dimensions, PASS framework, public strategic outline, independent pilot tracks, publication agenda, contributor history and technical maturity.
+- [ ] `STRATEGIC_PLAN.md` — public research strategy, pilot milestones, resources, risks, evaluation, and scientific publication objectives.
+- [ ] `research/PASS.md` — detailed research framework and its mapping to research programs.
+- [ ] `research/FOUNDATIONS.md` — expanded multidisciplinary literature review and competing perspectives.
+- [ ] `research/TECHNOLOGY_HORIZON.md` — dated technology horizon reviews and adoption decisions.
+- [ ] `ROADMAP.md` — measurable milestones with GitHub issues and acceptance criteria.
+- [ ] `CHANGELOG.md` — dated, substantive changes and research milestones.
+- [ ] `CONTRIBUTORS.md` — historical attribution and confirmed current contributions.
+- [ ] Separate U.S. and Zimbabwe pilot documentation, with site-specific status, consent/data governance, study design, and permitted results.
+- [ ] Research publication workstream: a research-question and manuscript register, protocol specifications, literature reviews, benchmark/evaluation reports, reproducibility packages, and links to actual preprints or publications as they become available.
+- [ ] GitHub issues, milestones and releases supporting traceable progress across implementation and research.
+
+The public plan should be reviewed periodically against actual work, not retroactively rewritten to make historical targets appear accomplished.
+
+### Social value and sustainable participation
+
+The initiative's original social impact objectives include SDG 1 (No Poverty), SDG 2 (Zero Hunger), SDG 10 (Reduced Inequalities), and SDG 17 (Partnerships for the Goals). These are areas of intended contribution, not demonstrated SDG outcome claims. Research, on-farm usefulness, farmer control, and sustainable economics should reinforce one another. Any commercial or reward model requires independent testing of farmer value, funding or willingness to pay, and appropriate legal/governance safeguards.
+
+---
+
+## Collaboration and Resourcing
+
+EdgeChain welcomes collaboration from growers, Extension professionals, agronomists, agricultural economists, privacy and security researchers, Edge AI and federated-learning researchers, engineers, and institutions interested in independently evaluating the work.
+
+| Potential collaboration | Concrete starting point |
+|---|---|
+| Growers and farm advisers | Discovery interviews and review of decision workflows; potential site-specific feasibility studies with consent. |
+| Agricultural researchers | Define relevant pilot profiles, agronomic baselines, outcome metrics, sampling and study design. |
+| Technical researchers | Reproduce synthetic experiments, critique threat models, compare algorithms and verify protocol assumptions. |
+| Funding and implementation partners | Support appropriately scoped field equipment, instrumentation, coordination, data governance, research evaluation and dissemination. |
+
+Pilot logistics depend on access to participating growers, site coordination, appropriately calibrated equipment, connectivity, study design, consent, and the resources required to conduct and publish the work. The Maryland track is based on the originating researcher's location and proposed local collaboration, not evidence of an existing institutional partnership. Specific budgets, secured funding and partner commitments will be documented only when available and verified; none are implied by listing potential collaborators.
+
+The intended outputs extend beyond a single farm or institution through publicly available code, documented protocols, reproducibility artifacts, independent comparison and potential replication. Expansion into other domains remains contingent on evidence of transferability. Practical sustainability and reward economics will be evaluated against participants' needs and costs rather than assumed.
+
+For preliminary collaboration inquiries, contact [Solomon Kembo](https://linkedin.com/in/solomonkembo).
+
+---
+
 ## Local Development
 
 ### Prerequisites
@@ -498,62 +681,29 @@ uv run python -m edgechain_lab.experiments.llm_oversight
 
 The lab uses synthetic data only. Generated research artifacts can be regenerated locally.
 
----
+<details>
+<summary>Pilot account recovery with Google (operator setup)</summary>
 
-## Team and Contributors
+Use the unified, same-origin web and API deployment for Google recovery. In Google Cloud,
+register a Web application OAuth client with the exact redirect URI
+`<app origin>/api/v1/auth/google/callback`. Set `EDGECHAIN_GOOGLE_APP_ORIGIN` to
+that app origin, supply `EDGECHAIN_GOOGLE_CLIENT_ID` and `EDGECHAIN_GOOGLE_CLIENT_SECRET`
+on the server, and include the app origin in `CORS_ORIGINS`. The pilot API must be
+enabled with `AGENT_ENABLED=true`. The database applies migration 016 on startup.
 
-EdgeChain is a collaborative initiative led by **Solomon Hopewell Kembo**, originating researcher and technical architect, based in Maryland, United States.
+An operator sends `POST /api/v1/auth/google/invites` with the existing
+`x-pilot-admin-key` header and a JSON body containing the existing account's
+`pilot_code` and intended Google `email`. Share the returned `invite_url` privately
+with that account holder. The link expires after 24 hours and issuing a replacement
+invalidates the previous link.
 
-The following contributors and coordination roles were documented in the project's pre-September 2026 history:
+For the first recovery check, use the existing coordinator account in a signed-out
+browser. Open the invitation, select **Link your Google account**, and choose the
+invited Google identity. Verify the existing coordinator ID, role, and access.
+Then sign out and verify **Continue with Google** restores the same account. The
+pilot-code and PIN login and admin coordinator enrollment remain available.
 
-| Contributor | Documented contribution / role | Location |
-|---|---|---|
-| **Solomon Hopewell Kembo** | Originating research, architecture, strategy and integration; hackathon project lead | Maryland, United States |
-| **Shankar Rao Mata** | Blockchain development and Compact contracts | India |
-| **Lokesh Yadav** | Frontend development / React UI | India |
-| **Charity Chirowamhangu** | AI governance and security | Maryland, United States |
-| **Odzi field coordination** | Farmer relationships, pilot onboarding, check-ins and review | Manicaland, Zimbabwe |
-
-Historical attribution is preserved without implying that every listed collaborator is currently committed to the U.S. pilot. Current and future deployment roles, research participation and authorship will be confirmed separately. The project welcomes agricultural researchers, privacy engineers, federated-learning researchers, and field partners.
-
-See [EdgeChain Insights #7](https://www.linkedin.com/pulse/edgechain-insights-7-when-fields-speak-proof-fear-fight-kembo-9zjoe) for the original hackathon team account and [the historical README](https://github.com/solkem/edgechain/blob/f9e047c9acdb184f86c1936796b4105aaf26d332/README.md) for the previously documented team and field roles.
-
----
-
-## Research and Impact Direction
-
-EdgeChain's objective is not limited to a single deployment location. Smallholder agriculture provides a demanding application environment for investigating broader questions in privacy-preserving Edge AI and decentralized IoT, including:
-
-- how distributed participants can contribute to collaborative AI without routinely centralizing raw data
-- how contribution quality can be evaluated under privacy constraints
-- how edge devices can establish trustworthy identity without exposing unnecessary participant information
-- how local or farmer-controlled infrastructure can reduce centralized data dependency
-- how AI systems can remain useful under intermittent connectivity and resource constraints
-- how participants can retain meaningful data ownership and exit rights
-
-Field expansion, adoption, and economic-impact claims will be based on documented results rather than assumed deployment numbers.
-
-### Public progress and repository evolution
-
-The repository will serve as a living, evidence-based record of the research program. Substantial milestones should be linked to dated commits, releases, experiment artifacts, field reports, or independently verifiable partner documentation. Planned milestones, active experiments, validated results, and accepted publications should be distinguished explicitly.
-
-Planned documentation improvements (not all files exist today):
-
-- [x] `README.md` — strategic research and parallel pilot tracks, publication agenda, contributor history, and technical maturity.
-- [ ] `STRATEGIC_PLAN.md` — public research strategy, pilot milestones, resources, risks, evaluation, and scientific publication objectives.
-- [ ] `ROADMAP.md` — measurable milestones with GitHub issues and acceptance criteria.
-- [ ] `CHANGELOG.md` — dated, substantive changes and research milestones.
-- [ ] `CONTRIBUTORS.md` — historical attribution and confirmed current contributions.
-- [ ] Separate U.S. and Zimbabwe pilot documentation, with site-specific status, consent/data governance, study design, and permitted results.
-- [ ] Research publication workstream: a research-question and manuscript register, protocol specifications, literature reviews, benchmark/evaluation reports, reproducibility packages, and links to actual preprints or publications as they become available.
-- [ ] GitHub issues, milestones and releases supporting traceable progress across implementation and research.
-
-The public plan should be reviewed periodically against actual work, not retroactively rewritten to make historical targets appear accomplished.
-
-### Social value and sustainable participation
-
-The initiative's original social impact objectives include SDG 1 (No Poverty), SDG 2 (Zero Hunger), SDG 10 (Reduced Inequalities), and SDG 17 (Partnerships for the Goals). These are areas of intended contribution, not demonstrated SDG outcome claims. Research, on-farm usefulness, farmer control, and sustainable economics should reinforce one another. Any commercial or reward model requires independent testing of farmer value, funding or willingness to pay, and appropriate legal/governance safeguards.
-
+</details>
 
 ---
 
@@ -594,26 +744,4 @@ The initiative's original social impact objectives include SDG 1 (No Poverty), S
 
 MIT - see [LICENSE](LICENSE)
 
----
-
 *Built from long-horizon research, field-driven constraints, and the principle that farmers should be able to benefit from their data without having to surrender control of it.*
-### Pilot account recovery with Google
-
-Use the unified, same-origin web and API deployment for Google recovery. In Google Cloud,
-register a Web application OAuth client with the exact redirect URI
-`<app origin>/api/v1/auth/google/callback`. Set `EDGECHAIN_GOOGLE_APP_ORIGIN` to
-that app origin, supply `EDGECHAIN_GOOGLE_CLIENT_ID` and `EDGECHAIN_GOOGLE_CLIENT_SECRET`
-on the server, and include the app origin in `CORS_ORIGINS`. The pilot API must be
-enabled with `AGENT_ENABLED=true`. The database applies migration 016 on startup.
-
-An operator sends `POST /api/v1/auth/google/invites` with the existing
-`x-pilot-admin-key` header and a JSON body containing the existing account's
-`pilot_code` and intended Google `email`. Share the returned `invite_url` privately
-with that account holder. The link expires after 24 hours and issuing a replacement
-invalidates the previous link.
-
-For the first recovery check, use the existing coordinator account in a signed-out
-browser. Open the invitation, select **Link your Google account**, and choose the
-invited Google identity. Verify the existing coordinator ID, role, and access.
-Then sign out and verify **Continue with Google** restores the same account. The
-pilot-code and PIN login and admin coordinator enrollment remain available.
