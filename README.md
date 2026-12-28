@@ -22,7 +22,7 @@ This question guides the research beyond any particular model, device, blockchai
 
 **Explore:** [Research motivation](#research-motivation-and-intellectual-foundations) · [Three dimensions of intelligence](#three-dimensions-of-intelligence) · [PASS framework](#pass-research-framework) · [Research strategy](#research-strategy) · [Agricultural pilots](#agricultural-pilots) · [Current MVP](#current-mvp-and-research-platform) · [Publication agenda](#research-publication-agenda) · [Technology horizon](#evolving-technological-landscape) · [Architecture](#architecture) · [Collaboration](#collaboration-and-resourcing) · [Local development](#local-development)
 
-**At a glance (December 2026):**
+**At a glance:**
 
 | Area | Status and evidence |
 |---|---|
